@@ -1,90 +1,133 @@
 layout: {zmk_keyboard: nickey44a}
 layers:
-  default: [TAB, Q, W, E, R, T, Y, U, I, O, P, '''', LCTRL, A, S, D, F, G, H, J, K, L, ;, '-', LSHFT, Z, X, C, V, B, LEFT WIN, DELETE, N, M, ',', ., /, '=', '2',
-    '1', SPACE, BSPC, RET, RALT]
+  default:
+  - TAB
+  - Q
+  - L
+  - U
+  - ','
+  - .
+  - F
+  - W
+  - I
+  - Y
+  - P
+  - ''''
+  - LCTRL
+  - {t: E, h: LEFT ALT}
+  - {t: I, h: LEFT ALT}
+  - {t: A, h: LEFT WIN}
+  - {t: O, h: LEFT SHIFT}
+  - '-'
+  - K
+  - {t: T, h: RIGHT SHIFT}
+  - {t: N, h: RIGHT WIN}
+  - {t: S, h: RIGHT ALT}
+  - H
+  - '-'
+  - LSHFT
+  - Z
+  - X
+  - C
+  - V
+  - ;
+  - LANG1
+  - LANG HIRAGANA
+  - G
+  - D
+  - M
+  - J
+  - B
+  - '='
+  - '2'
+  - {t: BACKSPACE, h: '1'}
+  - {t: ENTER, h: LEFT CONTROL}
+  - {t: TAB, h: RIGHT CONTROL}
+  - {t: SPACE, h: '2'}
+  - RALT
   '1':
   - ESCAPE
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - '`'
-  - {t: ▽, type: trans}
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - {t: ▽, type: trans}
-  - '~'
-  - {t: ▽, type: trans}
-  - F6
+  - F10
   - F7
   - F8
   - F9
+  - '5'
+  - '6'
+  - '['
+  - '"'
+  - ']'
+  - '@'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - {t: F4, h: LEFT ALT}
+  - {t: F5, h: LEFT WIN}
+  - {t: F6, h: LEFT SHIFT}
+  - F5
+  - LEFT
+  - {t: (, h: RIGHT SHIFT}
+  - {t: '''', h: RIGHT WIN}
+  - {t: ), h: RIGHT ALT}
+  - '#'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F12
+  - F1
+  - F2
+  - F3
   - F10
   - '3'
   - '&studio_unlock'
   - '['
-  - (
-  - )
-  - ']'
+  - '{'
+  - '`'
+  - '}'
   - \
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - DELETE
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '2':
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '?'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '%'
+  - <
+  - '='
+  - '>'
+  - ^
+  - '?'
+  - '7'
+  - '8'
+  - '9'
+  - '~'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '@'
-  - '#'
-  - $
+  - /
+  - {t: '*', h: LEFT ALT}
+  - {t: '-', h: LEFT WIN}
+  - {t: +, h: LEFT SHIFT}
   - {t: ▽, type: trans}
+  - '!'
+  - {t: '4', h: RIGHT SHIFT}
+  - {t: '5', h: RIGHT WIN}
+  - {t: '6', h: RIGHT ALT}
+  - '0'
+  - /
   - {t: ▽, type: trans}
+  - ;
+  - ':'
+  - '?'
   - '!'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '*'
-  - ^
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '&'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - $
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
