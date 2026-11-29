@@ -49,10 +49,10 @@
 
         layer_1 {
             bindings = <
-&kp ESCAPE  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                            &kp NUMBER_6      &kp N7                &kp N8                 &kp N9             &kp N0         &kp GRAVE
-&trans      &kp F1        &kp F2        &kp F3        &kp F4        &kp F5                                  &kp LEFT          &kp DOWN              &kp UP                 &kp RIGHT          &trans         &kp TILDE
-&trans      &kp F6        &kp F7        &kp F8        &kp F9        &kp F10       &mo 3     &studio_unlock  &kp LEFT_BRACKET  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp BACKSLASH  &trans
-                                                      &trans        &trans        &trans    &kp DELETE      &trans            &trans
+&kp ESCAPE  &kp F10  &kp F7           &kp F8           &kp F9             &kp NUMBER_5                            &kp NUMBER_6      &kp LEFT_BRACKET                  &kp DOUBLE_QUOTES  &kp RIGHT_BRACKET                &kp AT_SIGN    &trans
+&trans      &kp F11  &mt LEFT_ALT F4  &mt LEFT_WIN F5  &mt LEFT_SHIFT F6  &kp F5                                  &kp LEFT          &mt RIGHT_SHIFT LEFT_PARENTHESIS  &mt RIGHT_WIN SQT  &mt RIGHT_ALT RIGHT_PARENTHESIS  &kp HASH       &trans
+&trans      &kp F12  &kp F1           &kp F2           &kp F3             &kp F10       &mo 3     &studio_unlock  &kp LEFT_BRACKET  &kp LEFT_BRACE                    &kp GRAVE          &kp RIGHT_BRACE                  &kp BACKSLASH  &trans
+                                                       &trans             &trans        &trans    &trans          &trans            &trans
             >;
         };
 
