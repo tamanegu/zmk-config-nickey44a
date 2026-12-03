@@ -31,8 +31,8 @@ layers:
   - C
   - V
   - ;
+  - LANG2
   - LANG1
-  - LANG HIRAGANA
   - G
   - D
   - M
