@@ -42,7 +42,7 @@
             bindings = <
 &kp TAB    &kp Q           &kp L           &kp U           &kp COMMA         &kp PERIOD                                                        &kp F        &kp W              &kp I            &kp Y            &kp P  &kp SQT
 &kp LCTRL  &mt LEFT_ALT E  &mt LEFT_ALT I  &mt LEFT_WIN A  &mt LEFT_SHIFT O  &kp MINUS                                                         &kp K        &mt RIGHT_SHIFT T  &mt RIGHT_WIN N  &mt RIGHT_ALT S  &kp H  &kp MINUS
-&kp LSHFT  &kp Z           &kp X           &kp C           &kp V             &kp SEMICOLON    &kp LANG1                 &kp LANG_HIRAGANA      &kp G        &kp D              &kp M            &kp J            &kp B  &kp EQUAL
+&kp LSHFT  &kp Z           &kp X           &kp C           &kp V             &kp SEMICOLON    &kp LANG2                 &kp LANG1              &kp G        &kp D              &kp M            &kp J            &kp B  &kp EQUAL
                                                            &mo 2             &lt 1 BACKSPACE  &mt LEFT_CONTROL ENTER    &mt RIGHT_CONTROL TAB  &lt 2 SPACE  &kp RALT
             >;
         };
